@@ -3,9 +3,9 @@
 ### Alyssa Cooper & Joonpyo Jun
 
 **To Run** <p></p>
-Clone Unbrew to your computer by running `git clone https://github.com/Alyssa-Cooper/unbrew.git`
-CD into Unbrew `cd unbrew`
-To start the UI run `npm start`
+- Clone Unbrew to your computer by running `git clone https://github.com/Alyssa-Cooper/unbrew.git`
+- CD into Unbrew `cd unbrew`
+- To start the UI run `npm start`
 
 **About the UI** <p></p>
 The UI for Unbrew was created in [React](https://reactjs.org/) and the [Material-UI component](https://material-ui.com/) library. The UI design can be attributed to Material UI having a phenomenal library of reusable components readily available with example pages live. In fact, I began with a [Material-UI template](https://github.com/mui-org/material-ui) and I was able to modify it and learn a plethora from this process. 
